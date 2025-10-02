@@ -1,0 +1,7 @@
+langgraph
+langchain-core>=0.3.67
+ipykernel
+ipython
+jupyter
+nest_asyncio
+pyppeteer
